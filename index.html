@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang='ar' dir='rtl'>
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
 <title>طلبات عمل محمود علي</title>
 <style>
 body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:#f7f5f2;color:#222;margin:0;padding:0}
@@ -21,78 +21,61 @@ footer{color:#999;font-size:12px;margin-top:26px;text-align:center}
 </style>
 </head>
 <body>
-<div class="card">
+<div class='card'>
 <h1>طلبات عمل محمود علي</h1>
-<div class="sub">متابعة لطلبات العمل المُرسلة لمحمود علي (حداد تسليح، خبرة أكثر من 13 سنة). الأرقام حقيقية وتُحدَّث يوميًا.</div>
-<div class="sub" style="font-weight:700;color:#1a2e4a">آخر تحديث للبيانات: 2026-11-28 9:19:57 م بتوقيت القاهرة</div>
-<div class="sub" id="nowclock" style="color:#2c7a3f;font-weight:700"></div>
-<div class="sub" style="color:#888;font-size:12px">تُحدَّث البيانات في المصدر كل 5 دقائق؛ وقد يتأخر ظهور أحدث رقم على الصفحة بضع دقائق بسبب ذاكرة GitHub Pages المؤقتة (حتى 10 دقائق تقريبًا). الساعة أعلاه تتحرك لحظيًا وهي المرجع للوقت الآن.</div>
+<div class='sub'>متابعة لطلبات العمل المُرسلة لمحمود علي (حداد تسليح، خبرة أكثر من 13 سنة). الأرقام حقيقية موثقة من صندوق المرسلات ورسائل تأكيد المنصات.</div>
+<div class='sub' id='dstamp' style='font-weight:700;color:#1a2e4a'></div>
+<div class='sub' id='nowclock' style='color:#2c7a3f;font-weight:700'></div>
+<div class='sub' style='color:#888;font-size:12px'>الأرقام والختم يُجلبان مباشرة من مصدر البيانات كل 60 ثانية، ومصدر البيانات يُحدَّث كل 5 دقائق — ما تراه على هذه الصفحة أحدث من 5 دقائق دائمًا، والساعة الخضراء تتحرك لحظيًا.</div>
+
+<a class='live' href='https://files.instinct.com/rhabnj6avkls-mahmoud-ali-job-applications-tracker'>صفحة المتابعة الحية — القائمة الكاملة بالشركات والطلبات<small>تُحدَّث يوميًا بأسماء الشركات وحالة كل طلب</small></a>
+
+<h2>ملخص اليوم (28 نوفمبر)</h2>
+<table id='sumtable'><tbody id='sumrows'></tbody></table>
+<div class='note' id='replynote'></div>
+
+<h2>التفصيل حسب الدولة (مرتبة بالأولوية: أرمينيا، رومانيا، ألبانيا، كرواتيا، إيطاليا، ثم الباقي)</h2>
+<table id='cnttable'><tbody id='cntrows'></tbody></table>
+
+<div class='note'>تدقيق الأرقام (9:14 م): الإيميلات حُسبت من صندوق المرسلات مباشرة، وتقسيمها بالدول يعتمد لغة الرسالة؛ 40 رسالة (قوالب إنجليزية لدول متعددة + رسائل متابعة لنفس الشركات) غير مقسمة بالدولة، وإيميلات ألبانيا وأرمينيا ضمنها (لم يمكن فصلها بلغة الرسالة). ألمانيا والنمسا موثقتان معًا بـ22 رسالة بالقالب الألماني. فرنسا 40 مؤكدة بـ40 رسالة تأكيد Hellowork؛ إيطاليا 9 مؤكدة بـ9 رسائل تأكيد Randstad؛ ليتوانيا 24 مؤكدة برسائل CVbankas + 7 عبر cvmarket بصفحة نجاح (بانتظار تأكيد الإيميل)؛ ألبانيا 4 مؤكدة برسائل duapune؛ كندا 40 عبر عناوين Job Bank الحكومية + 7 بقوالب إنجليزية. LinkedIn مؤكد على الشاشة لأن المنصة لا ترسل تأكيدًا لكل طلب. لاتفيا: طلب cv.lv لشركة UPB بانتظار التأكيد (غير محسوب في الإجمالي).</div>
+
+<div class='note'>كندا: 40 من الطلبات أُرسلت اليوم عبر عناوين أصحاب العمل الموثقة على منصة Job Bank الحكومية الكندية (وظائف مزارع + 5 وظائف حداد تسليح/حديد).</div>
+
+<div class='note'>الأولوية في التقديم: الدول التي تستقبل العمال المصريين فعلًا (رومانيا، إيطاليا، كرواتيا، ثم أرمينيا وألبانيا) مع الاستمرار في باقي الدول. محمود علي مستعد لأي موقع وأي جدول عمل، ويحتاج مساعدة صاحب العمل في إجراءات التأشيرة، ومعه رخصة قيادة.</div>
+
+<footer>آخر تحديث يظهر أعلى الصفحة ويُجلب مباشرة من مصدر البيانات كل 60 ثانية.</footer>
+</div>
+
 <script>
+var FALLBACK = {"stamp": "2026-11-28 9:23:15 م", "summary": [["طلبات عبر الإيميل (شركات موثقة)", "239"], ["طلبات عبر المنصات (غير LinkedIn)", "87"], ["طلبات عبر LinkedIn", "11"], ["الإجمالي", "337 طلبًا (239 إيميل: 233 وصلت، 6 ارتدت ولم تصل؛ 98 عبر المنصات منها 11 LinkedIn)"], ["ردود وصلت", "0"], ["مقابلات", "0"], ["نسبة الرد", "0% حتى الآن"]], "replyNote": "نسبة الرد محسوبة من الطلبات التي وصلت فعلًا (233 إيميل + 98 منصة). لا يوجد أي رد حتى الآن — الردود على مثل هذه الطلبات تأتي عادة خلال أيام.", "countries": [["أرمينيا", "—", "0", "0"], ["رومانيا", "17", "0", "0"], ["ألبانيا", "—", "4", "0"], ["كرواتيا", "21", "1", "0"], ["إيطاليا", "32", "9", "4"], ["ليتوانيا", "13", "31", "0"], ["بولندا", "1", "0", "0"], ["لاتفيا", "14", "0", "0"], ["فرنسا", "10", "40", "0"], ["البرتغال", "14", "0", "2"], ["إسبانيا", "8", "0", "1"], ["ألمانيا + النمسا", "22", "1", "0"], ["كندا", "47", "1", "4"], ["دول أخرى + رسائل متابعة", "40", "0", "0"], ["الإجمالي", "239", "87", "11"]]};
+function render(d){
+  if(!d) return;
+  var el = document.getElementById('dstamp');
+  if(el && d.stamp) el.textContent = 'آخر تحديث للبيانات: ' + d.stamp + ' بتوقيت القاهرة';
+  var rn = document.getElementById('replynote');
+  if(rn && d.replyNote) rn.textContent = d.replyNote;
+  var st = document.getElementById('sumrows');
+  if(st && d.summary){ st.innerHTML = d.summary.map(function(r){return '<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>';}).join(''); }
+  var ct = document.getElementById('cntrows');
+  if(ct && d.countries){ ct.innerHTML = '<tr><th>الدولة</th><th>إيميلات مُرسلة (موثقة)</th><th>منصات أخرى</th><th>LinkedIn</th></tr>' + d.countries.map(function(r){return '<tr><td>'+r.join('</td><td>')+'</td></tr>';}).join(''); }
+}
+function pull(){
+  fetch('https://raw.githubusercontent.com/reyad1894/reyad1894.github.io/main/data.json?t='+Date.now(), {cache:'no-store'})
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(d){ if(d) render(d); })
+    .catch(function(){});
+}
 function tick(){
   var now = new Date(new Date().toLocaleString('en-US',{timeZone:'Africa/Cairo'}));
   var h = now.getHours(), ap = h < 12 ? 'ص' : 'م';
   h = h % 12; if (h === 0) h = 12;
   var p = function(n){ return (n<10?'0':'')+n; };
   var el = document.getElementById('nowclock');
-  if (el) el.textContent = 'الساعة الآن بتوقيت القاهرة: ' + h + ':' + p(now.getMinutes()) + ':' + p(now.getSeconds()) + ' ' + ap + ' - الصفحة تتحدث تلقائيًا';
+  if (el) el.textContent = 'الساعة الآن بتوقيت القاهرة: ' + h + ':' + p(now.getMinutes()) + ':' + p(now.getSeconds()) + ' ' + ap;
 }
+render(FALLBACK);
+pull(); setInterval(pull, 60000);
 tick(); setInterval(tick, 1000);
-// data refresh note
 </script>
-
-<a class="live" href="https://files.instinct.com/rhabnj6avkls-mahmoud-ali-job-applications-tracker">صفحة المتابعة الحية — القائمة الكاملة بالشركات والطلبات<small>تُحدَّث يوميًا بأسماء الشركات وحالة كل طلب</small></a>
-
-<h2>ملخص اليوم (28 نوفمبر)</h2>
-<table>
-<tr><th>النوع</th><th>العدد</th></tr>
-<tr><td>طلبات عبر الإيميل (شركات موثقة)</td><td>239</td></tr>
-<tr><td>طلبات عبر المنصات (غير LinkedIn)</td><td>87</td></tr>
-<tr><td>طلبات عبر LinkedIn</td><td>11</td></tr>
-<tr><td>الإجمالي</td><td>337 طلبًا (239 إيميل: 233 وصلت، 6 ارتدت ولم تصل؛ 98 عبر المنصات منها 11 LinkedIn)</td></tr>
-<tr><td>ردود وصلت</td><td>0</td></tr>
-<tr><td>مقابلات</td><td>0</td></tr>
-<tr><td>نسبة الرد</td><td>0% حتى الآن</td></tr>
-</table>
-<div class="note">نسبة الرد محسوبة من الطلبات التي وصلت فعلًا (233 إيميل + 98 منصة). لا يوجد أي رد حتى الآن — الردود على مثل هذه الطلبات تأتي عادة خلال أيام.</div>
-
-<h2>التفصيل حسب الدولة (إيميلات / منصات)</h2>
-<table>
-<tr><th>الدولة</th><th>إيميلات مُرسلة (موثقة)</th><th>منصات أخرى</th><th>LinkedIn</th></tr>
-<tr><td>كندا</td><td>47</td><td>1</td><td>4</td></tr>
-<tr><td>إيطاليا</td><td>32</td><td>9</td><td>4</td></tr>
-<tr><td>ألمانيا + النمسا</td><td>22</td><td>1</td><td>0</td></tr>
-<tr><td>كرواتيا</td><td>21</td><td>1</td><td>0</td></tr>
-<tr><td>رومانيا</td><td>17</td><td>0</td><td>0</td></tr>
-<tr><td>لاتفيا</td><td>14</td><td>0</td><td>0</td></tr>
-<tr><td>البرتغال</td><td>14</td><td>0</td><td>2</td></tr>
-<tr><td>ليتوانيا</td><td>13</td><td>31</td><td>0</td></tr>
-<tr><td>فرنسا</td><td>10</td><td>40</td><td>0</td></tr>
-<tr><td>إسبانيا</td><td>8</td><td>0</td><td>1</td></tr>
-<tr><td>بولندا</td><td>1</td><td>0</td><td>0</td></tr>
-<tr><td>ألبانيا</td><td>—</td><td>4</td><td>0</td></tr>
-<tr><td>دول أخرى + رسائل متابعة</td><td>40</td><td>0</td><td>0</td></tr>
-<tr><td>الإجمالي</td><td>239</td><td>87</td><td>11</td></tr>
-</table>
-
-<div class="note">كندا: 40 من الطلبات أُرسلت اليوم عبر عناوين أصحاب العمل الموثقة على منصة Job Bank الحكومية الكندية (وظائف مزارع + 5 وظائف حداد تسليح/حديد).</div>
-
-<div class="note">تدقيق الأرقام (9:14 م): الإيميلات حُسبت من صندوق المرسلات مباشرة، وتقسيمها بالدول يعتمد لغة الرسالة؛ 40 رسالة (قوالب إنجليزية لدول متعددة + رسائل متابعة لنفس الشركات) غير مقسمة بالدولة، وإيميلات ألبانيا ضمنها. ألمانيا والنمسا موثقتان معًا بـ22 رسالة بالقالب الألماني. فرنسا 40 مؤكدة بـ40 رسالة تأكيد Hellowork؛ إيطاليا 9 مؤكدة بـ9 رسائل تأكيد Randstad؛ ليتوانيا 24 مؤكدة برسائل CVbankas + 7 عبر cvmarket بصفحة نجاح (بانتظار تأكيد الإيميل)؛ ألبانيا 4 مؤكدة برسائل duapune؛ كندا 40 عبر عناوين Job Bank الحكومية + 7 بقوالب إنجليزية. LinkedIn مؤكد على الشاشة لأن المنصة لا ترسل تأكيدًا لكل طلب. لاتفيا: طلب cv.lv لشركة UPB بانتظار التأكيد (غير محسوب في الإجمالي).</div>
-
-<h2>الأهداف الشهرية (أهداف وليست نتائج)</h2>
-<table>
-<tr><th>البند</th><th>الهدف الشهري لكل دولة</th></tr>
-<tr><td>طلبات عبر الإيميل</td><td>1000</td></tr>
-<tr><td>طلبات عبر المنصات</td><td>1000</td></tr>
-</table>
-<div class="note">ملاحظة صادقة: هذه أهداف طموحة. الوصول إليها يعتمد على توفر عناوين شركات موثقة (نرسل فقط لعناوين رسمية مؤكدة في نفس اليوم، بدون تكرار لأي شركة) وعلى الحد اليومي لإرسال جيميل. عند نفاد العناوين الموثقة في دولة معينة سنعلن السقف الواقعي لها بدلًا من حشو القائمة بعناوين غير موثقة.</div>
-
-<footer>تقديم مجاني عبر قنوات رسمية وموثقة فقط. لا رسوم لأي جهة.</footer>
-</div>
 </body>
 </html>
-
-
-
-
-
-
