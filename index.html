@@ -60,10 +60,21 @@ function render(d){
   if(ct && d.countries){ ct.innerHTML = '<tr><th>الدولة</th><th>إيميلات مُرسلة (موثقة)</th><th>منصات أخرى</th><th>LinkedIn</th></tr>' + d.countries.map(function(r){return '<tr><td>'+r.join('</td><td>')+'</td></tr>';}).join(''); }
 }
 function pull(){
-  fetch('https://raw.githubusercontent.com/reyad1894/reyad1894.github.io/main/data.json?t='+Date.now(), {cache:'no-store'})
+  var bust = Date.now();
+  fetch('https://api.github.com/repos/reyad1894/reyad1894.github.io/contents/data.json?ref=main&t='+bust, {cache:'no-store', headers:{'Accept':'application/vnd.github+json'}})
     .then(function(r){ return r.ok ? r.json() : null; })
-    .then(function(d){ if(d) render(d); })
-    .catch(function(){});
+    .then(function(j){
+      if(!j || !j.content){ throw new Error('api'); }
+      var bytes = Uint8Array.from(atob(j.content.replace(/\n/g,'')), function(c){ return c.charCodeAt(0); });
+      var d = JSON.parse(new TextDecoder('utf-8').decode(bytes));
+      render(d);
+    })
+    .catch(function(){
+      fetch('https://raw.githubusercontent.com/reyad1894/reyad1894.github.io/main/data.json?t='+bust, {cache:'no-store'})
+        .then(function(r){ return r.ok ? r.json() : null; })
+        .then(function(d){ if(d) render(d); })
+        .catch(function(){});
+    });
 }
 function tick(){
   var now = new Date(new Date().toLocaleString('en-US',{timeZone:'Africa/Cairo'}));
