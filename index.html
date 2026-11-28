@@ -6,17 +6,19 @@
 <title>طلبات عمل محمود علي</title>
 <style>
 body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:#f7f5f2;color:#222;margin:0;padding:0}
-.card{max-width:820px;margin:24px auto;background:#fff;border-radius:16px;padding:28px 24px;box-shadow:0 1px 6px rgba(0,0,0,.08)}
+.card{max-width:860px;margin:24px auto;background:#fff;border-radius:16px;padding:28px 24px;box-shadow:0 1px 6px rgba(0,0,0,.08)}
 h1{font-size:26px;margin:0 0 4px}
 .sub{color:#666;font-size:14px;margin-bottom:18px}
 h2{font-size:19px;margin:26px 0 10px;border-bottom:2px solid #1a2e4a;padding-bottom:6px;color:#1a2e4a}
 table{width:100%;border-collapse:collapse;font-size:15px}
 th,td{padding:8px 6px;border-bottom:1px solid #eee;text-align:right}
 th{color:#1a2e4a;background:#f2f5f9}
-td:last-child,th:last-child{text-align:left}
 .live{display:block;background:#1a2e4a;color:#fff;text-decoration:none;text-align:center;border-radius:12px;padding:16px 12px;font-size:17px;font-weight:700;margin:18px 0}
 .live small{display:block;font-weight:400;font-size:12px;margin-top:6px;color:#cfd8e3}
 .note{background:#fdf6e5;border-radius:10px;padding:10px 14px;font-size:14px;margin-top:14px;color:#7a5b00}
+.tgt{background:#eef7ee;border-radius:10px;padding:10px 14px;font-size:14px;margin-top:14px;color:#2c5a2e}
+.age{color:#2c7a3f;font-weight:700;font-size:13px}
+.ld{color:#888;font-size:12px}
 footer{color:#999;font-size:12px;margin-top:26px;text-align:center}
 </style>
 </head>
@@ -25,8 +27,10 @@ footer{color:#999;font-size:12px;margin-top:26px;text-align:center}
 <h1>طلبات عمل محمود علي</h1>
 <div class='sub'>متابعة لطلبات العمل المُرسلة لمحمود علي (حداد تسليح، خبرة أكثر من 13 سنة). الأرقام حقيقية موثقة من صندوق المرسلات ورسائل تأكيد المنصات.</div>
 <div class='sub' id='dstamp' style='font-weight:700;color:#1a2e4a'></div>
+<div class='age' id='dage'></div>
 <div class='sub' id='nowclock' style='color:#2c7a3f;font-weight:700'></div>
-<div class='sub' style='color:#888;font-size:12px'>الأرقام والختم يُجلبان مباشرة من مصدر البيانات كل 60 ثانية، ومصدر البيانات يُحدَّث كل 5 دقائق — ما تراه على هذه الصفحة أحدث من 5 دقائق دائمًا، والساعة الخضراء تتحرك لحظيًا.</div>
+<div class='ld' id='dload'>يتم تحديث البيانات…</div>
+<div class='sub' style='color:#888;font-size:12px'>الأرقام والختم يُجلبان مباشرة من مصدر البيانات كل 60 ثانية، ومصدر البيانات يُحدَّث كل 5 دقائق. الصفحة لا تعرض أرقامًا أقدم من المضمّنة فيها أبدًا، وتعرض عمر البيانات المعروضة بصراحة.</div>
 
 <a class='live' href='https://files.instinct.com/rhabnj6avkls-mahmoud-ali-job-applications-tracker'>صفحة المتابعة الحية — القائمة الكاملة بالشركات والطلبات<small>تُحدَّث يوميًا بأسماء الشركات وحالة كل طلب</small></a>
 
@@ -41,15 +45,33 @@ footer{color:#999;font-size:12px;margin-top:26px;text-align:center}
 
 <div class='note'>كندا: 40 من الطلبات أُرسلت اليوم عبر عناوين أصحاب العمل الموثقة على منصة Job Bank الحكومية الكندية (وظائف مزارع + 5 وظائف حداد تسليح/حديد).</div>
 
+<h2>المنصات المسجلة مقابل الطلبات المُرسلة منها</h2>
+<table id='pltable'><tbody id='plrows'></tbody></table>
+
+<h2>الأهداف الشهرية مقابل المنفذ (دول الأولوية)</h2>
+<table id='tgttable'><tbody id='tgtrows'></tbody></table>
+<div class='tgt' id='tgtnote'></div>
+
 <div class='note'>الأولوية في التقديم: الدول التي تستقبل العمال المصريين فعلًا (رومانيا، إيطاليا، كرواتيا، ثم أرمينيا وألبانيا) مع الاستمرار في باقي الدول. محمود علي مستعد لأي موقع وأي جدول عمل، ويحتاج مساعدة صاحب العمل في إجراءات التأشيرة، ومعه رخصة قيادة.</div>
 
-<footer>آخر تحديث يظهر أعلى الصفحة ويُجلب مباشرة من مصدر البيانات كل 60 ثانية.</footer>
+<footer>آخر تحديث يظهر أعلى الصفحة مع عمر البيانات، ويُجلب مباشرة من مصدر البيانات كل 60 ثانية.</footer>
 </div>
 
 <script>
-var FALLBACK = {"stamp": "2026-11-28 9:23:15 م", "summary": [["طلبات عبر الإيميل (شركات موثقة)", "239"], ["طلبات عبر المنصات (غير LinkedIn)", "87"], ["طلبات عبر LinkedIn", "11"], ["الإجمالي", "337 طلبًا (239 إيميل: 233 وصلت، 6 ارتدت ولم تصل؛ 98 عبر المنصات منها 11 LinkedIn)"], ["ردود وصلت", "0"], ["مقابلات", "0"], ["نسبة الرد", "0% حتى الآن"]], "replyNote": "نسبة الرد محسوبة من الطلبات التي وصلت فعلًا (233 إيميل + 98 منصة). لا يوجد أي رد حتى الآن — الردود على مثل هذه الطلبات تأتي عادة خلال أيام.", "countries": [["أرمينيا", "—", "0", "0"], ["رومانيا", "17", "0", "0"], ["ألبانيا", "—", "4", "0"], ["كرواتيا", "21", "1", "0"], ["إيطاليا", "32", "9", "4"], ["ليتوانيا", "13", "31", "0"], ["بولندا", "1", "0", "0"], ["لاتفيا", "14", "0", "0"], ["فرنسا", "10", "40", "0"], ["البرتغال", "14", "0", "2"], ["إسبانيا", "8", "0", "1"], ["ألمانيا + النمسا", "22", "1", "0"], ["كندا", "47", "1", "4"], ["دول أخرى + رسائل متابعة", "40", "0", "0"], ["الإجمالي", "239", "87", "11"]]};
+var FALLBACK = {"ts": 1795894947, "stamp": "2026-11-28 9:42:00 م", "summary": [["طلبات عبر الإيميل (شركات موثقة)", "239"], ["طلبات عبر المنصات (غير LinkedIn)", "87"], ["طلبات عبر LinkedIn", "11"], ["الإجمالي", "337 طلبًا (239 إيميل: 233 وصلت، 6 ارتدت ولم تصل؛ 98 عبر المنصات منها 11 LinkedIn)"], ["ردود وصلت", "0"], ["مقابلات", "0"], ["نسبة الرد", "0% حتى الآن"]], "replyNote": "نسبة الرد محسوبة من الطلبات التي وصلت فعلًا (233 إيميل + 98 منصة). لا يوجد أي رد حتى الآن — الردود على مثل هذه الطلبات تأتي عادة خلال أيام.", "targets": {"emails": 3000, "platforms": 3000, "linkedin": 1000, "note": "الأهداف الشهرية لكل دولة: 3000 إيميل + 3000 منصات (1000 على كل من 3 منصات) + 1000 LinkedIn. وتيرة LinkedIn المعتمدة حاليًا ~50/يوم إجمالًا بحد أقصى، والإنجاز الفعلي يعتمد على توفر الوظائف المناسبة."}, "countries": [["أرمينيا", "—", "0", "0"], ["رومانيا", "17", "0", "0"], ["ألبانيا", "—", "4", "0"], ["كرواتيا", "21", "1", "0"], ["إيطاليا", "32", "9", "4"], ["ليتوانيا", "13", "31", "0"], ["بولندا", "1", "0", "0"], ["لاتفيا", "14", "0", "0"], ["فرنسا", "10", "40", "0"], ["البرتغال", "14", "0", "2"], ["إسبانيا", "8", "0", "1"], ["ألمانيا + النمسا", "22", "1", "0"], ["كندا", "47", "1", "4"], ["دول أخرى + رسائل متابعة", "40", "0", "0"], ["الإجمالي", "239", "87", "11"]]};
+var shownTs = 0;
+function fmtAge(ts){
+  var s = Math.max(0, Math.floor(Date.now()/1000) - ts);
+  var m = Math.floor(s/60);
+  if (m < 1) return 'أقل من دقيقة';
+  if (m === 1) return 'دقيقة واحدة';
+  if (m === 2) return 'دقيقتان';
+  if (m <= 10) return m + ' دقائق';
+  return m + ' دقيقة';
+}
 function render(d){
-  if(!d) return;
+  if(!d || !d.ts || d.ts < shownTs) return;
+  shownTs = d.ts;
   var el = document.getElementById('dstamp');
   if(el && d.stamp) el.textContent = 'آخر تحديث للبيانات: ' + d.stamp + ' بتوقيت القاهرة';
   var rn = document.getElementById('replynote');
@@ -57,10 +79,36 @@ function render(d){
   var st = document.getElementById('sumrows');
   if(st && d.summary){ st.innerHTML = d.summary.map(function(r){return '<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>';}).join(''); }
   var ct = document.getElementById('cntrows');
-  if(ct && d.countries){ ct.innerHTML = '<tr><th>الدولة</th><th>إيميلات مُرسلة (موثقة)</th><th>منصات أخرى</th><th>LinkedIn</th></tr>' + d.countries.map(function(r){return '<tr><td>'+r.join('</td><td>')+'</td></tr>';}).join(''); }
+  if(ct && d.countries){
+    ct.innerHTML = '<tr><th>الدولة</th><th>إيميلات مُرسلة (موثقة)</th><th>منصات أخرى</th><th>LinkedIn</th></tr>' + d.countries.map(function(r){return '<tr><td>'+r.join('</td><td>')+'</td></tr>';}).join('');
+  }
+  var pl = document.getElementById('plrows');
+  if(pl && d.platforms){
+    pl.innerHTML = '<tr><th>المنصة</th><th>الدولة</th><th>الحالة</th><th>طلبات مُرسلة</th></tr>' + d.platforms.map(function(p){return '<tr><td>'+p.name+'</td><td>'+p.country+'</td><td>'+p.status+'</td><td>'+p.apps+'</td></tr>';}).join('');
+  }
+  var tb = document.getElementById('tgtrows');
+  if(tb && d.targets && d.targets.perCountry){
+    var t = d.targets.perCountry;
+    var prio = ['أرمينيا','رومانيا','ألبانيا','كرواتيا','إيطاليا'];
+    tb.innerHTML = '<tr><th>الدولة</th><th>إيميلات (منفذ/الهدف)</th><th>منصات (منفذ/الهدف)</th><th>LinkedIn (منفذ/الهدف)</th></tr>' + prio.map(function(name){
+      var row = d.countries.find(function(r){ return r[0] === name; }) || [name,'0','0','0'];
+      return '<tr><td>' + name + '</td><td>' + row[1] + ' / ' + t.emails + '</td><td>' + row[2] + ' / ' + t.platforms + '</td><td>' + row[3] + ' / ' + t.linkedin + '</td></tr>';
+    }).join('');
+  }
+  var tn = document.getElementById('tgtnote');
+  if(tn && d.targets && d.targets.note) tn.textContent = d.targets.note;
+  var ag = document.getElementById('dage');
+  if(ag) ag.textContent = 'عمر البيانات المعروضة: ' + fmtAge(shownTs);
+}
+function ageTick(){
+  if (!shownTs) return;
+  var ag = document.getElementById('dage');
+  if (ag) ag.textContent = 'عمر البيانات المعروضة: ' + fmtAge(shownTs);
 }
 function pull(){
   var bust = Date.now();
+  var ld = document.getElementById('dload');
+  if (ld) ld.style.display = 'block';
   fetch('https://api.github.com/repos/reyad1894/reyad1894.github.io/contents/data.json?ref=main&t='+bust, {cache:'no-store', headers:{'Accept':'application/vnd.github+json'}})
     .then(function(r){ return r.ok ? r.json() : null; })
     .then(function(j){
@@ -74,7 +122,8 @@ function pull(){
         .then(function(r){ return r.ok ? r.json() : null; })
         .then(function(d){ if(d) render(d); })
         .catch(function(){});
-    });
+    })
+    .finally(function(){ if (ld) ld.style.display = 'none'; });
 }
 function tick(){
   var now = new Date(new Date().toLocaleString('en-US',{timeZone:'Africa/Cairo'}));
@@ -87,6 +136,7 @@ function tick(){
 render(FALLBACK);
 pull(); setInterval(pull, 60000);
 tick(); setInterval(tick, 1000);
+setInterval(ageTick, 30000);
 </script>
 </body>
 </html>
