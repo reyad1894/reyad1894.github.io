@@ -1,6 +1,6 @@
 {
- "ts": 1796202457,
- "stamp": "2026-12-02 11:07:37 ص",
+ "ts": 1796203027,
+ "stamp": "2026-12-02 11:17:07 ص",
  "summary": [
   [
    "طلبات عبر الإيميل (وصلت فعلًا، بعد استبعاد المرتدة)",
@@ -20,7 +20,7 @@
   ],
   [
    "ردود وصلت",
-   "18 (17 رفض + رد واحد من CMC)"
+   "19 (18 رفض + رد واحد من CMC)"
   ],
   [
    "مقابلات",
@@ -28,10 +28,10 @@
   ],
   [
    "نسبة الرد",
-   "1.3% (كلها تقريبًا رفض، بلا مقابلات)"
+   "1.4% (كلها تقريبًا رفض، بلا مقابلات)"
   ]
  ],
- "replyNote": "نسبة الرد = 18 ردًا من 1349 طلبًا وصل فعلًا. الردود: 17 رفضًا (Kostmann وBauvira ومزرعة Demeterhof في ألمانيا، Soma البرتغال، Mostostal بولندا، ING-GRAD كرواتيا، Abalone Angers وAxia فرنسا، LUMAR سلوفينيا، Raaak أوسترهاوت وabiant وظيفة Ijzervlechter في هولندا، وOsmosi عبر LinkedIn لوظيفة MANOVALE EDILE في إيطاليا، وTemporis Thouars فرنسا، وSmart Metal Group بلغاريا، وCarpenteria Metallica GT وEmmepi Group إيطاليا، وطلب abiant الثاني BBL-traject في هولندا) ورد واحد من CMC. لا مقابلات ولا عروض حتى الآن. الارتدادات (43) غير محسوبة.",
+ "replyNote": "نسبة الرد = 19 ردًا من 1349 طلبًا وصل فعلًا. الردود: 18 رفضًا (Kostmann وBauvira ومزرعة Demeterhof في ألمانيا، Soma البرتغال، Mostostal بولندا، ING-GRAD كرواتيا، Abalone Angers وAxia فرنسا، LUMAR سلوفينيا، Raaak أوسترهاوت وabiant وظيفة Ijzervlechter في هولندا، وOsmosi عبر LinkedIn لوظيفة MANOVALE EDILE في إيطاليا، وTemporis Thouars فرنسا، وSmart Metal Group بلغاريا، وCarpenteria Metallica GT وEmmepi Group إيطاليا، وطلب abiant الثاني BBL-traject في هولندا، وRandstad Limburg في بلجيكا) ورد واحد من CMC. لا مقابلات ولا عروض حتى الآن. الارتدادات (43) غير محسوبة.",
  "targets": {
   "perCountry": {
    "emails": 3000,
