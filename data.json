@@ -1,10 +1,10 @@
 {
- "ts": 1796366119,
- "stamp": "2026-12-04 08:35:19 ص",
+ "ts": 1796366191,
+ "stamp": "2026-12-04 08:36:31 ص",
  "summary": [
   [
    "طلبات عبر الإيميل (وصلت فعلًا، بعد استبعاد المرتدة)",
-   "1701"
+   "1700"
   ],
   [
    "طلبات عبر المنصات (غير LinkedIn)",
@@ -16,7 +16,7 @@
   ],
   [
    "الإجمالي",
-   "1829 طلبًا وصل فعلًا (1701 إيميل + 117 منصات + 11 LinkedIn). أُرسل 1758 إيميل وارتد منها 57 ولا تُحسب"
+   "1828 طلبًا وصل فعلًا (1700 إيميل + 117 منصات + 11 LinkedIn). أُرسل 1758 إيميل وارتد منها 58 ولا تُحسب"
   ],
   [
    "ردود وصلت",
@@ -31,7 +31,7 @@
    "1.1% (كلها تقريبًا رفض، بلا مقابلات)"
   ]
  ],
- "replyNote": "نسبة الرد = 20 ردًا من 1829 طلبًا وصل فعلًا. الردود: 19 رفضًا (Kostmann وBauvira ومزرعة Demeterhof في ألمانيا، Soma البرتغال، Mostostal بولندا، ING-GRAD كرواتيا، Abalone Angers وAxia فرنسا، LUMAR سلوفينيا، Raaak أوسترهاوت وabiant وظيفة Ijzervlechter في هولندا، وOsmosi عبر LinkedIn لوظيفة MANOVALE EDILE في إيطاليا، وTemporis Thouars فرنسا، وSmart Metal Group بلغاريا، وCarpenteria Metallica GT وEmmepi Group إيطاليا، وطلب abiant الثاني BBL-traject في هولندا، وRandstad Limburg في بلجيكا، وFSConcrete إيطاليا - لا شاغر حاليًا ويحتفظون بالإيميل) ورد واحد من CMC. لا مقابلات ولا عروض حتى الآن. الارتدادات (57) غير محسوبة.",
+ "replyNote": "نسبة الرد = 20 ردًا من 1828 طلبًا وصل فعلًا. الردود: 19 رفضًا (Kostmann وBauvira ومزرعة Demeterhof في ألمانيا، Soma البرتغال، Mostostal بولندا، ING-GRAD كرواتيا، Abalone Angers وAxia فرنسا، LUMAR سلوفينيا، Raaak أوسترهاوت وabiant وظيفة Ijzervlechter في هولندا، وOsmosi عبر LinkedIn لوظيفة MANOVALE EDILE في إيطاليا، وTemporis Thouars فرنسا، وSmart Metal Group بلغاريا، وCarpenteria Metallica GT وEmmepi Group إيطاليا، وطلب abiant الثاني BBL-traject في هولندا، وRandstad Limburg في بلجيكا، وFSConcrete إيطاليا - لا شاغر حاليًا ويحتفظون بالإيميل) ورد واحد من CMC. لا مقابلات ولا عروض حتى الآن. الارتدادات (58) غير محسوبة.",
  "targets": {
   "perCountry": {
    "emails": 3000,
@@ -141,10 +141,10 @@
   ],
   [
    "ليتوانيا",
-   "29",
+   "28",
    "31",
    "0",
-   "1"
+   "2"
   ],
   [
    "البرتغال",
@@ -246,10 +246,10 @@
   ],
   [
    "الإجمالي",
-   "1701",
+   "1700",
    "117",
    "11",
-   "57"
+   "58"
   ]
  ],
  "platforms": [
