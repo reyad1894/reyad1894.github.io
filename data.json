@@ -1,10 +1,10 @@
 {
- "ts": 1796363458,
- "stamp": "2026-12-04 07:50:58 ص",
+ "ts": 1796363593,
+ "stamp": "2026-12-04 07:53:13 ص",
  "summary": [
   [
    "طلبات عبر الإيميل (وصلت فعلًا، بعد استبعاد المرتدة)",
-   "1635"
+   "1634"
   ],
   [
    "طلبات عبر المنصات (غير LinkedIn)",
@@ -16,7 +16,7 @@
   ],
   [
    "الإجمالي",
-   "1763 طلبًا وصل فعلًا (1635 إيميل + 117 منصات + 11 LinkedIn). أُرسل 1687 إيميل وارتد منها 52 ولا تُحسب"
+   "1762 طلبًا وصل فعلًا (1634 إيميل + 117 منصات + 11 LinkedIn). أُرسل 1687 إيميل وارتد منها 53 ولا تُحسب"
   ],
   [
    "ردود وصلت",
@@ -31,7 +31,7 @@
    "1.1% (كلها تقريبًا رفض، بلا مقابلات)"
   ]
  ],
- "replyNote": "نسبة الرد = 20 ردًا من 1763 طلبًا وصل فعلًا. الردود: 19 رفضًا (Kostmann وBauvira ومزرعة Demeterhof في ألمانيا، Soma البرتغال، Mostostal بولندا، ING-GRAD كرواتيا، Abalone Angers وAxia فرنسا، LUMAR سلوفينيا، Raaak أوسترهاوت وabiant وظيفة Ijzervlechter في هولندا، وOsmosi عبر LinkedIn لوظيفة MANOVALE EDILE في إيطاليا، وTemporis Thouars فرنسا، وSmart Metal Group بلغاريا، وCarpenteria Metallica GT وEmmepi Group إيطاليا، وطلب abiant الثاني BBL-traject في هولندا، وRandstad Limburg في بلجيكا، وFSConcrete إيطاليا - لا شاغر حاليًا ويحتفظون بالإيميل) ورد واحد من CMC. لا مقابلات ولا عروض حتى الآن. الارتدادات (52) غير محسوبة.",
+ "replyNote": "نسبة الرد = 20 ردًا من 1762 طلبًا وصل فعلًا. الردود: 19 رفضًا (Kostmann وBauvira ومزرعة Demeterhof في ألمانيا، Soma البرتغال، Mostostal بولندا، ING-GRAD كرواتيا، Abalone Angers وAxia فرنسا، LUMAR سلوفينيا، Raaak أوسترهاوت وabiant وظيفة Ijzervlechter في هولندا، وOsmosi عبر LinkedIn لوظيفة MANOVALE EDILE في إيطاليا، وTemporis Thouars فرنسا، وSmart Metal Group بلغاريا، وCarpenteria Metallica GT وEmmepi Group إيطاليا، وطلب abiant الثاني BBL-traject في هولندا، وRandstad Limburg في بلجيكا، وFSConcrete إيطاليا - لا شاغر حاليًا ويحتفظون بالإيميل) ورد واحد من CMC. لا مقابلات ولا عروض حتى الآن. الارتدادات (53) غير محسوبة.",
  "targets": {
   "perCountry": {
    "emails": 3000,
@@ -127,10 +127,10 @@
   ],
   [
    "التشيك",
-   "49",
+   "48",
    "0",
    "0",
-   "1"
+   "2"
   ],
   [
    "سلوفاكيا",
@@ -246,10 +246,10 @@
   ],
   [
    "الإجمالي",
-   "1635",
+   "1634",
    "117",
    "11",
-   "52"
+   "53"
   ]
  ],
  "platforms": [
